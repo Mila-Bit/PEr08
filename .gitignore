@@ -1,0 +1,46 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кеш байткода и упаковка
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+
+# Локальные данные приложения (SQLite-кеш ответов)
+*.db
+
+# ChromaDB (векторный индекс; пересобирается при запуске)
+chroma_db/
+
+# Тесты и покрытие
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Логи
+*.log
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.swp
+*~
+
+# ОС
+.DS_Store
+Thumbs.db
